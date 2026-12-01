@@ -2,9 +2,9 @@
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Remplacement de gardien d'immeuble sous 24 à 48h (Paris, 92, 78) | CoproSolutions",
+  title: "Pôle Gardiens : Remplacement de gardien d'immeuble sous 24–48h (Paris, 92, 78)",
   description:
-    "Basée à Boulogne-Billancourt, CoproSolutions assure le remplacement de gardien d'immeuble en copropriété (Paris 75, 92, 78) : arrêt maladie, congés, passation de clés et suivi qualité sans sous-traitance.",
+    "Pôle Gardiens CoproSolutions : remplacement de gardien d'immeuble sous 24 à 48h et recrutement 100% gratuit* avec un interlocuteur unique à Paris, Hauts-de-Seine (92) et Yvelines (78).",
   alternates: {
     canonical: "/remplacement-gardien",
   },
@@ -14,17 +14,17 @@ const faqItems = [
   {
     question: "En combien de temps pouvez-vous remplacer un gardien d'immeuble en arrêt maladie ?",
     answer:
-      "Basés au 73 rue du Château à Boulogne-Billancourt (92100), nous mettons en place un gardien remplaçant qualifié sous 24 à 48h sur Paris (75), les Hauts-de-Seine (92), les Yvelines (78) et le Val-de-Marne (94), dès validation du devis.",
+      "Basés à Boulogne-Billancourt (92), nous mettons en place un gardien remplaçant qualifié sous 24 à 48h sur Paris (75), les Hauts-de-Seine (92), les Yvelines (78) et le Val-de-Marne (94), dès validation du devis.",
   },
   {
-    question: "Comment se déroule la passation des clés, badges et consignes de la loge ?",
+    question: "Qui pilote le remplacement de gardien pour le syndic ?",
     answer:
-      "Un protocole de passation écrit est établi le premier jour (avec le gardien titulaire, un membre du conseil syndical ou le gestionnaire) : inventaire des clés et passes Vigik, codes d'accès, horaires d'ouverture de la loge, distribution du courrier et jours de sortie des bacs.",
+      "Vous bénéficiez d'un interlocuteur unique dédié au sein de notre Pôle Gardiens pour coordonner la prise de poste, le suivi des consignes de la résidence et la restitution des accès en fin de mission.",
   },
   {
-    question: "Quelle est la différence entre un remplacement en catégorie A et catégorie B ?",
+    question: "Intervenez-vous sur tous types d'immeubles (petites résidences et IGH) ?",
     answer:
-      "Nous adaptons le profil et le planning aux spécificités de votre copropriété : simple service d'entretien et sortie des poubelles (catégorie A) ou tenue complète de la loge, accueil des résidents, réception des colis/courriers et surveillance (catégorie B).",
+      "Oui, nous adaptons le profil du remplaçant aux spécificités de votre copropriété : employé d'immeuble (catégorie A) ou gardien logé (catégorie B), petite résidence parisienne ou Immeuble de Grande Hauteur (IGH).",
   },
   {
     question: "Fournissez-vous les documents administratifs pour le syndic ?",
@@ -38,9 +38,9 @@ const serviceSchema = {
   "@graph": [
     {
       "@type": "Service",
-      name: "Remplacement de gardien d'immeuble et de copropriété",
+      name: "Pôle Gardiens — Remplacement de gardien d'immeuble et de copropriété",
       description:
-        "Remplacement de gardien d'immeuble de courte, moyenne ou longue durée pour syndics et copropriétés à Paris (75), Hauts-de-Seine (92) et Yvelines (78).",
+        "Remplacement de gardien d'immeuble de courte, moyenne ou longue durée avec interlocuteur unique pour syndics et copropriétés à Paris et en Île-de-France.",
       provider: {
         "@id": "https://www.coprosolutions.net/#organization",
       },
@@ -72,7 +72,7 @@ export default function RemplacementGardien() {
       <section className="bg-slate-900 px-6 py-20 text-white">
         <div className="mx-auto max-w-5xl text-center">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-green-400">
-            COPROSOLUTIONS • INTERVENTION SOUS 24 À 48H (PARIS, 92, 78)
+            PÔLE 1 • GARDIENS D’IMMEUBLE • INTERLOCUTEUR UNIQUE
           </p>
 
           <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl">
@@ -81,8 +81,8 @@ export default function RemplacementGardien() {
 
           <p className="mx-auto max-w-3xl text-lg leading-8 text-slate-200">
             Arrêt maladie imprévu, congés d’été, fêtes de fin d’année ou période
-            de transition : nous assurons la continuité intégrale du service en
-            copropriété avec passation de consignes structurée et zéro sous-traitance.
+            de transition : notre Pôle Gardiens assure la continuité intégrale du
+            service en copropriété sous 24 à 48h, avec zéro sous-traitance.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -106,7 +106,7 @@ export default function RemplacementGardien() {
       {/* INTRODUCTION MÉTIER */}
       <section className="mx-auto max-w-5xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-bold">
-          Une continuité de service immédiate pour soulager les syndics et conseils syndicaux
+          Une continuité de service immédiate pilotée par un interlocuteur unique
         </h2>
 
         <div className="space-y-5 text-lg leading-8 text-gray-600">
@@ -118,34 +118,33 @@ export default function RemplacementGardien() {
           </p>
 
           <p>
-            Forts de{" "}
-            <strong>
-              5 années d’expérience à la direction d’une agence spécialisée dans le
-              remplacement de gardiens en Île-de-France
-            </strong>
-            , nous avons conçu une organisation terrain rodée au départ de
-            Boulogne-Billancourt (73 rue du Château, 92100) pour déployer des
-            remplaçants fiables, autonomes et habitués aux exigences des résidences
-            parisiennes et de l’Ouest parisien.
+            Forts de <strong>5 années d’expérience à la direction d’une agence spécialisée
+            dans le remplacement de gardiens en Île-de-France</strong>, nous avons structuré
+            notre <strong>Pôle Gardiens</strong> au départ de Boulogne-Billancourt (92)
+            pour déployer des remplaçants fiables et expérimentés sur les petites,
+            moyennes copropriétés et Immeubles de Grande Hauteur (IGH).
           </p>
 
           <p>
-            Que votre immeuble relève d’un poste d’employé d’immeuble (catégorie A)
-            ou d’un gardien logé (catégorie B), chaque intervention fait l’objet
-            d’un démarrage encadré sur site et d’un suivi direct par le dirigeant.
+            Et si votre gardien part à la retraite ou démissionne, notre Pôle Gardiens
+            prend également en charge le{" "}
+            <Link href="/recrutement-gardien" className="font-bold text-green-700 underline">
+              recrutement de votre nouveau gardien 100 % gratuitement*
+            </Link>{" "}
+            tout en assurant l’intérim sur place.
           </p>
         </div>
       </section>
 
-      {/* PROTOCOLE EN 3 ÉTAPES */}
+      {/* LES GARANTIES DU PÔLE GARDIENS */}
       <section className="bg-blue-950 px-6 py-16 text-white">
         <div className="mx-auto max-w-6xl">
           <h2 className="mb-4 text-center text-3xl font-bold">
-            Notre protocole de remplacement en 3 étapes
+            Les engagements de notre Pôle Gardiens
           </h2>
           <p className="mx-auto mb-12 max-w-3xl text-center text-blue-100">
-            Un processus sécurisé et éprouvé pour les gestionnaires de copropriété,
-            de la demande de devis jusqu’au retour du titulaire.
+            Un accompagnement réactif et sécurisé pour les gestionnaires de
+            copropriété, de l’urgence jusqu’au retour du titulaire.
           </p>
 
           <div className="grid gap-6 md:grid-cols-3">
@@ -153,7 +152,7 @@ export default function RemplacementGardien() {
               <div className="mb-3 text-3xl font-black text-green-400">01</div>
               <h3 className="mb-2 text-xl font-bold">Chiffrage & dossier sous 24h</h3>
               <p className="text-sm leading-7 text-blue-100">
-                Analyse de la fiche de poste (horaires, tâches, spécificités de
+                Analyse rapide de votre besoin (horaires, tâches, spécificités de
                 l’immeuble) et envoi immédiat du devis accompagné de nos attestations
                 (URSSAF, RC Pro, Kbis).
               </p>
@@ -161,21 +160,19 @@ export default function RemplacementGardien() {
 
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <div className="mb-3 text-3xl font-black text-green-400">02</div>
-              <h3 className="mb-2 text-xl font-bold">Passation des clés & consignes</h3>
+              <h3 className="mb-2 text-xl font-bold">Interlocuteur unique dédié</h3>
               <p className="text-sm leading-7 text-blue-100">
-                Accueil sur site avec remise formalisée du trousseau, badges Vigik,
-                codes techniques, plan des locaux poubelles et prise en compte des
-                consignes de la résidence.
+                Un responsable unique pour coordonner la prise de poste, le respect
+                des consignes de la résidence et le suivi auprès du syndic.
               </p>
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <div className="mb-3 text-3xl font-black text-green-400">03</div>
-              <h3 className="mb-2 text-xl font-bold">Suivi qualité & relation CS apaisée</h3>
+              <h3 className="mb-2 text-xl font-bold">Zéro sous-traitance</h3>
               <p className="text-sm leading-7 text-blue-100">
-                Contrôles réguliers sur site par le dirigeant, remontée rapide des
-                anomalies au gestionnaire et suivi relationnel dédié pour prévenir
-                toute réclamation des résidents.
+                Des agents salariés habitués aux exigences des copropriétés
+                parisiennes, des Hauts-de-Seine et des Yvelines.
               </p>
             </div>
           </div>
@@ -186,7 +183,7 @@ export default function RemplacementGardien() {
       <section className="bg-slate-50 px-6 py-16">
         <div className="mx-auto max-w-6xl">
           <h2 className="mb-4 text-center text-3xl font-bold">
-            Dans quelles situations faire appel à CoproSolutions ?
+            Dans quelles situations faire appel à notre Pôle Gardiens ?
           </h2>
 
           <p className="mx-auto mb-12 max-w-3xl text-center leading-7 text-gray-600">
@@ -217,13 +214,13 @@ export default function RemplacementGardien() {
 
             <article className="rounded-2xl bg-white p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-blue-700">
-                Période de transition & recrutement
+                Transition & recrutement 100 % gratuit*
               </h3>
               <p className="leading-7 text-gray-600">
-                Continuité assurée entre le départ d’un gardien (retraite, démission)
-                et l’embauche du nouveau titulaire. Voir aussi notre service de{" "}
-                <Link href="/recrutement-gardien" className="font-semibold text-blue-700 underline">
-                  recrutement de gardien
+                Continuité assurée entre le départ d’un gardien et l’embauche du
+                nouveau titulaire grâce à notre{" "}
+                <Link href="/recrutement-gardien" className="font-semibold text-green-700 underline">
+                  recrutement gratuit*
                 </Link>.
               </p>
             </article>
@@ -268,8 +265,8 @@ export default function RemplacementGardien() {
         </h2>
 
         <p className="mb-8 text-lg leading-8 text-gray-600">
-          Le cahier des charges est calqué sur les missions habituelles du poste
-          pour que les résidents conservent exactement le même niveau de service.
+          Les prestations sont adaptées aux missions habituelles du poste afin que
+          les résidents conservent exactement le même niveau de service.
         </p>
 
         <div className="grid gap-5 md:grid-cols-2">
@@ -365,15 +362,6 @@ export default function RemplacementGardien() {
           <Link href="/zones/boulogne-billancourt" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
             Boulogne-Billancourt
           </Link>
-          <Link href="/zones/hauts-de-seine/neuilly-sur-seine" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
-            Neuilly-sur-Seine
-          </Link>
-          <Link href="/zones/hauts-de-seine/issy-les-moulineaux" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
-            Issy-les-Moulineaux
-          </Link>
-          <Link href="/zones/hauts-de-seine/levallois-perret" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
-            Levallois-Perret
-          </Link>
           <Link href="/zones/paris-15" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
             Paris 15e
           </Link>
@@ -383,22 +371,24 @@ export default function RemplacementGardien() {
           <Link href="/zones/yvelines/versailles" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
             Versailles
           </Link>
-          <Link href="/zones/yvelines" className="rounded-xl border p-4 text-center font-semibold text-slate-700 hover:shadow-md">
-            Saint-Germain-en-Laye
-          </Link>
         </div>
 
         <div className="mt-10 grid gap-4 md:grid-cols-3">
-          <Link href="/nettoyage-copropriete-paris" className="rounded-xl bg-slate-50 p-5 font-semibold text-blue-700 hover:shadow-md">
-            Nettoyage de copropriétés à Paris →
+          <Link href="/recrutement-gardien" className="rounded-xl bg-green-50 p-5 font-semibold text-green-800 hover:shadow-md">
+            Recrutement de gardien 100 % gratuit* →
           </Link>
-          <Link href="/recrutement-gardien" className="rounded-xl bg-slate-50 p-5 font-semibold text-blue-700 hover:shadow-md">
-            Recrutement de gardien d’immeuble →
+          <Link href="/nettoyage-copropriete-paris" className="rounded-xl bg-slate-50 p-5 font-semibold text-blue-700 hover:shadow-md">
+            Pôle 2 : Entretien copropriété & IGH →
           </Link>
           <Link href="/travaux-exceptionnels" className="rounded-xl bg-slate-50 p-5 font-semibold text-blue-700 hover:shadow-md">
-            Débarras & travaux exceptionnels →
+            Pôle 3 : Parkings, moquettes & débarras →
           </Link>
         </div>
+
+        <p className="mt-6 text-xs text-gray-500">
+          * Recrutement de gardien d’immeuble offert dans le cadre d’un partenariat
+          avec CoproSolutions (modalités précisées sur simple demande).
+        </p>
       </section>
 
       {/* CTA */}
@@ -429,16 +419,6 @@ export default function RemplacementGardien() {
               📞 06 58 87 65 79
             </a>
           </div>
-
-          <p className="mt-6 text-sm text-blue-200">
-            Siège social : 73 rue du Château, 92100 Boulogne-Billancourt •{" "}
-            <a
-              href="mailto:coprosolutions@coprosolutions.net"
-              className="underline hover:text-white"
-            >
-              coprosolutions@coprosolutions.net
-            </a>
-          </p>
         </div>
       </section>
     </div>

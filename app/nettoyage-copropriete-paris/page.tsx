@@ -2,9 +2,9 @@
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Entreprise de nettoyage de copropriétés à Paris (75) — Devis AG 48h",
+  title: "Pôle Entretien : Nettoyage de copropriétés à Paris (75) — Petites, moyennes & IGH",
   description:
-    "Nettoyage et entretien d'immeubles et copropriétés à Paris (75) : halls haussmanniens, escaliers, tapis, ascenseurs, sortie des poubelles et devis comparatif AG sous 48h.",
+    "Pôle Entretien CoproSolutions : nettoyage et entretien régulier de copropriétés à Paris (75), petites résidences, immeubles haussmanniens et IGH. Interlocuteur unique et devis AG sous 48h.",
   alternates: {
     canonical: "/nettoyage-copropriete-paris",
   },
@@ -36,22 +36,22 @@ const faqItems = [
   {
     question: "Comment obtenir un devis comparatif pour une Assemblée Générale à Paris ?",
     answer:
-      "Nous effectuons une visite technique gratuite de votre immeuble parisien (ou étudions votre cahier des charges actuel) et vous remettons un devis détaillé poste par poste sous 48h, prêt à être joint à la convocation d'AG.",
+      "Nous effectuons une visite technique gratuite de votre immeuble parisien et vous remettons un devis détaillé poste par poste sous 48h, prêt à être joint à la convocation d'AG.",
+  },
+  {
+    question: "Intervenez-vous aussi bien sur les petites copropriétés que sur les IGH ?",
+    answer:
+      "Oui. Notre Pôle Entretien est dimensionné pour assurer l'entretien régulier de toutes les typologies d'immeubles : petites copropriétés haussmanniennes, résidences moyennes et Immeubles de Grande Hauteur (IGH).",
   },
   {
     question: "Utilisez-vous des produits adaptés aux immeubles haussmanniens (marbre, tapis, laiton) ?",
     answer:
-      "Oui. Nos agents sont formés à l'entretien des matériaux anciens des copropriétés parisiennes : aspiration avec brosses adaptées des tapis d'escalier, lavage au savon neutre des sols en pierre ou marbre, et lustrage des cuivres et boiseries.",
-  },
-  {
-    question: "Comment gérez-vous la sortie des poubelles dans les rues parisiennes ?",
-    answer:
-      "Nous respectons scrupuleusement les créneaux de collecte de la Ville de Paris par arrondissement (bacs verts, jaunes et blancs) : sortie en fin de journée ou tôt le matin et rentrée immédiate après passage de la benne afin d'éviter toute amende de voirie.",
+      "Oui. Nos agents sont formés à l'entretien des matériaux anciens des copropriétés parisiennes : aspiration soignée des tapis d'escalier, lavage au savon neutre des sols en pierre ou marbre, et lustrage des cuivres et boiseries.",
   },
   {
     question: "Travaillez-vous avec des sous-traitants à Paris ?",
     answer:
-      "Non, zéro sous-traitance. Tous nos agents sont salariés de CoproSolutions et encadrés directement par le dirigeant avec affichage du cahier des charges dans le hall et contrôle qualité régulier.",
+      "Non, zéro sous-traitance. Tous nos agents sont salariés de CoproSolutions et vous disposez d'un interlocuteur unique dédié pour le suivi de vos copropriétés.",
   },
 ];
 
@@ -60,9 +60,9 @@ const serviceSchema = {
   "@graph": [
     {
       "@type": "Service",
-      name: "Nettoyage et entretien de copropriétés à Paris (75)",
+      name: "Pôle Entretien — Nettoyage régulier de copropriétés à Paris (petites, moyennes résidences & IGH)",
       description:
-        "Entretien régulier des parties communes, immeubles haussmanniens et résidences à Paris : halls, escaliers, ascenseurs, locaux poubelles et vitrerie.",
+        "Entretien régulier des parties communes, immeubles haussmanniens, résidences et IGH à Paris : halls, escaliers, ascenseurs, locaux poubelles et vitrerie.",
       provider: {
         "@id": "https://www.coprosolutions.net/#organization",
       },
@@ -98,7 +98,7 @@ export default function NettoyageCoproprieteParis() {
       <section className="bg-slate-900 px-6 py-20 text-white">
         <div className="mx-auto max-w-5xl text-center">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-green-400">
-            COPROSOLUTIONS • PARIS (75) • DEVIS AG SOUS 48H
+            PÔLE 2 • ENTRETIEN RÉGULIER • PETITES, MOYENNES COPROPRIÉTÉS & IGH
           </p>
 
           <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl">
@@ -106,10 +106,10 @@ export default function NettoyageCoproprieteParis() {
           </h1>
 
           <p className="mx-auto max-w-3xl text-lg leading-8 text-slate-200">
-            Immeubles haussmanniens, résidences modernes ou ensembles sur cour :
-            CoproSolutions assure l’entretien régulier des parties communes, la
-            rotation des poubelles et le suivi qualité sur site pour les syndics
-            et conseils syndicaux parisiens.
+            Petites copropriétés haussmanniennes, résidences moyennes ou Immeubles
+            de Grande Hauteur (IGH) : notre Pôle Entretien assure la propreté
+            régulière de vos parties communes et la gestion des poubelles avec
+            un interlocuteur unique.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -133,30 +133,24 @@ export default function NettoyageCoproprieteParis() {
       {/* INTRODUCTION */}
       <section className="mx-auto max-w-5xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-bold">
-          Une entreprise de nettoyage dédiée aux copropriétés parisiennes
+          Un pôle dédié à l’entretien régulier de toutes vos copropriétés parisiennes
         </h2>
 
         <div className="space-y-5 text-lg leading-8 text-gray-600">
           <p>
-            À Paris, l’entretien d’une copropriété exige rigueur, discrétion et
-            connaissance des contraintes locales : accès par digicode ou Vigik,
-            escaliers de service, tapis en laine, parquets cirés, cours pavées
-            et créneaux stricts de collecte des ordures ménagères.
+            À Paris, chaque copropriété possède ses propres exigences : immeubles
+            haussmanniens avec tapis et boiseries, résidences familiales sur cour ou
+            Immeubles de Grande Hauteur (IGH) à fort trafic nécessitant une rigueur
+            quotidienne.
           </p>
 
           <p>
             Implantée aux portes de Paris (73 rue du Château à Boulogne-Billancourt),
             <strong> CoproSolutions</strong> accompagne les cabinets de syndics
-            et les conseils syndicaux avec un engagement simple :{" "}
-            <strong>zéro sous-traitance</strong>, un cahier des charges affiché
-            dans chaque immeuble et des contrôles qualité réguliers effectués
-            directement par le dirigeant.
-          </p>
-
-          <p>
-            Vous préparez votre prochaine Assemblée Générale ou souhaitez changer
-            de prestataire suite à un manque de suivi ? Nous visitons votre
-            immeuble et vous remettons un chiffrage clair sous 48h.
+            et les conseils syndicaux avec un engagement clair :{" "}
+            <strong>zéro sous-traitance</strong> et un{" "}
+            <strong>interlocuteur unique dédié</strong> pour le suivi régulier de
+            vos immeubles.
           </p>
         </div>
       </section>
@@ -169,8 +163,8 @@ export default function NettoyageCoproprieteParis() {
           </h2>
 
           <p className="mx-auto mb-12 max-w-3xl text-center leading-7 text-gray-600">
-            Un cahier des charges précis, adapté à la configuration et au standing
-            de chaque copropriété parisienne.
+            Des interventions calibrées selon la taille, l’architecture et la
+            fréquentation de chaque copropriété.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -196,7 +190,7 @@ export default function NettoyageCoproprieteParis() {
 
             <article className="rounded-2xl bg-white p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-blue-700">
-                Cabines d’ascenseurs
+                Cabines d’ascenseurs & paliers IGH
               </h3>
               <p className="leading-7 text-gray-600">
                 Nettoyage des miroirs, parois inox, platines de commande, sols et
@@ -209,7 +203,7 @@ export default function NettoyageCoproprieteParis() {
                 Sortie des poubelles & locaux bacs
               </h3>
               <p className="leading-7 text-gray-600">
-                Rotation des conteneurs selon les jours de collecte de votre
+                Sortie et rentrée des conteneurs selon les jours de collecte de votre
                 arrondissement, lavage et désinfection des locaux poubelles.
               </p>
             </article>
@@ -220,62 +214,61 @@ export default function NettoyageCoproprieteParis() {
               </h3>
               <p className="leading-7 text-gray-600">
                 Balayage des cours pavées, passages cochers, locaux vélos/poussettes
-                et nettoyage des parkings souterrains.
+                et entretien courant des accès souterrains.
               </p>
             </article>
 
             <article className="rounded-2xl bg-white p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-blue-700">
-                Vitrerie & remises en état
+                Vitrerie & prestations exceptionnelles
               </h3>
               <p className="leading-7 text-gray-600">
-                Nettoyage des verrières, fenêtres d’escaliers, débarras de caves
-                et remise en état après travaux ou sinistre.
+                En complément du contrat annuel, notre{" "}
+                <Link href="/travaux-exceptionnels" className="font-semibold text-blue-700 underline">
+                  Pôle Exceptionnel
+                </Link>{" "}
+                assure le lavage des parkings, shampoing moquettes et débarras.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      {/* FREQUENCE */}
+      {/* TYPOLOGIES D'IMMEUBLES */}
       <section className="mx-auto max-w-5xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-bold">
-          Des formules calibrées selon la taille de votre immeuble
+          Des formules calibrées pour chaque taille de copropriété
         </h2>
-
-        <p className="mb-8 text-lg leading-8 text-gray-600">
-          Nous adaptons le nombre de passages hebdomadaires au trafic de la
-          résidence et au budget voté en Assemblée Générale :
-        </p>
 
         <div className="grid gap-6 md:grid-cols-3">
           <article className="rounded-2xl border p-6">
             <h3 className="mb-3 text-xl font-bold text-blue-900">
-              1 à 2 passages / semaine
+              Petites copropriétés
             </h3>
             <p className="leading-7 text-gray-600">
-              Idéal pour les petits immeubles parisiens (10 à 25 lots) :
-              entretien complet des parties communes et des accès.
+              Immeubles de 10 à 25 lots : passages hebdomadaires optimisés pour
+              maintenir des parties communes impeccables dans le respect du budget AG.
             </p>
           </article>
 
           <article className="rounded-2xl border p-6">
             <h3 className="mb-3 text-xl font-bold text-blue-900">
-              3 à 6 passages / semaine
+              Moyennes résidences
             </h3>
             <p className="leading-7 text-gray-600">
-              Adapté aux résidences à fort passage, immeubles avec professions
-              libérales ou copropriétés sans gardien nécessitant la sortie des bacs.
+              Immeubles multi-cages ou résidences avec cour : passages fréquents,
+              sortie et rentrée des bacs et suivi régulier par votre interlocuteur unique.
             </p>
           </article>
 
           <article className="rounded-2xl border p-6">
             <h3 className="mb-3 text-xl font-bold text-blue-900">
-              Renfort & travaux ponctuels
+              Grands ensembles & IGH
             </h3>
             <p className="leading-7 text-gray-600">
-              Shampouinage de tapis, lavage haute pression de cour, débarras
-              d’encombrants avec compte-rendu photo avant/après.
+              Immeubles de Grande Hauteur (IGH) et résidences à fort trafic :
+              organisation dédiée, entretien quotidien des circulations, ascenseurs
+              et locaux techniques.
             </p>
           </article>
         </div>
@@ -338,13 +331,13 @@ export default function NettoyageCoproprieteParis() {
             href="/remplacement-gardien"
             className="font-semibold text-blue-700 hover:underline"
           >
-            Remplacement de gardien d’immeuble à Paris →
+            Pôle 1 : Remplacement & recrutement gardien gratuit* →
           </Link>
           <Link
             href="/travaux-exceptionnels"
             className="font-semibold text-blue-700 hover:underline"
           >
-            Débarras & travaux exceptionnels →
+            Pôle 3 : Parkings, moquettes & débarras →
           </Link>
         </div>
       </section>
@@ -377,15 +370,6 @@ export default function NettoyageCoproprieteParis() {
               📞 06 58 87 65 79
             </a>
           </div>
-
-          <p className="mt-6">
-            <a
-              href="mailto:coprosolutions@coprosolutions.net"
-              className="text-blue-100 hover:underline"
-            >
-              coprosolutions@coprosolutions.net
-            </a>
-          </p>
         </div>
       </section>
     </div>

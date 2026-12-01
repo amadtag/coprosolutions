@@ -2,9 +2,9 @@
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Recrutement de gardien d'immeuble à Paris & Île-de-France (CDI / CDD)",
+  title: "Pôle Gardiens : Recrutement de gardien d'immeuble 100 % gratuit* (Paris, 92, 78)",
   description:
-    "Accompagnement des syndics et conseils syndicaux pour le recrutement de gardiens d'immeuble (catégories A et B) à Paris, Hauts-de-Seine (92) et Yvelines (78) : présélection et contrôle des références.",
+    "Pôle Gardiens CoproSolutions : recrutement de gardien d'immeuble 100 % gratuit* et remplacement sous 24 à 48h avec un interlocuteur unique à Paris et en Île-de-France.",
   alternates: {
     canonical: "/recrutement-gardien",
   },
@@ -12,19 +12,19 @@ export const metadata: Metadata = {
 
 const faqItems = [
   {
-    question: "Comment sélectionnez-vous les candidats au poste de gardien d'immeuble ?",
+    question: "Pourquoi le recrutement de gardien d'immeuble est-il 100 % gratuit* chez CoproSolutions ?",
     answer:
-      "Chaque candidat est reçu en entretien individuel pour évaluer sa maîtrise des tâches d'entretien, sa présentation, son sens du relationnel avec les résidents et sa connaissance des règles de sécurité d'un immeuble. Nous vérifions systématiquement ses références auprès d'anciens employeurs ou syndics.",
+      "Notre Pôle Gardiens accompagne les syndics et conseils syndicaux sans aucun honoraire de cabinet de recrutement dans le cadre d'un partenariat avec CoproSolutions (remplacement pendant la transition ou contrat d'entretien associé). Contactez votre interlocuteur dédié pour connaître les modalités exactes.",
   },
   {
-    question: "Pouvez-vous assurer l'intérim pendant la période de recrutement ?",
+    question: "Avons-nous un interlocuteur unique pour le remplacement et le recrutement ?",
     answer:
-      "Oui. C'est l'un de nos points forts : pendant que nous sélectionnons le futur gardien titulaire pour votre copropriété, nos équipes assurent le remplacement sur site sans interruption de service.",
+      "Oui. Votre interlocuteur unique au sein de notre Pôle Gardiens assure la continuité de service sur l'immeuble dès 24 à 48h tout en pilotant la sélection des candidats jusqu'à la prise de poste du nouveau titulaire.",
   },
   {
     question: "Recrutez-vous aussi bien des employés d'immeuble (catégorie A) que des gardiens logés (catégorie B) ?",
     answer:
-      "Oui, nous définissons avec le gestionnaire et le conseil syndical la fiche de poste précise selon la configuration de la résidence (avec ou sans loge, unités de valeur, amplitude horaire, sorties de bacs).",
+      "Oui, nous présentons des profils qualifiés adaptés à chaque typologie d'immeuble : petite ou moyenne copropriété, résidence avec loge ou Immeuble de Grande Hauteur (IGH).",
   },
 ];
 
@@ -33,9 +33,9 @@ const serviceSchema = {
   "@graph": [
     {
       "@type": "Service",
-      name: "Recrutement de gardien d'immeuble et employé d'immeuble",
+      name: "Pôle Gardiens — Recrutement de gardien d'immeuble 100 % gratuit*",
       description:
-        "Présélection, vérification des références et mise en relation de gardiens d'immeuble qualifiés pour les copropriétés à Paris et en Île-de-France.",
+        "Sélection et présentation de gardiens d'immeuble qualifiés (catégories A et B) sans frais pour les syndics et copropriétés à Paris et en Île-de-France.",
       provider: {
         "@id": "https://www.coprosolutions.net/#organization",
       },
@@ -67,18 +67,18 @@ export default function RecrutementGardienPage() {
       <section className="bg-slate-900 px-6 py-20 text-white">
         <div className="mx-auto max-w-5xl text-center">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-green-400">
-            COPROSOLUTIONS • RECRUTEMENT & SÉLECTION TERRAIN
+            PÔLE 1 • GARDIENS D’IMMEUBLE • INTERLOCUTEUR UNIQUE
           </p>
 
           <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl">
-            Recrutement de gardien d’immeuble à Paris et en Île-de-France
+            Recrutement de gardien d’immeuble 100 % gratuit*
           </h1>
 
           <p className="mx-auto max-w-3xl text-lg leading-8 text-slate-200">
             Départ à la retraite, création de poste ou remplacement définitif :
-            nous aidons les syndics et conseils syndicaux à recruter un gardien
-            ou employé d’immeuble fiable, expérimenté et adapté au standing de
-            leur copropriété.
+            notre Pôle Gardiens accompagne les syndics et conseils syndicaux à Paris
+            et en Île-de-France avec un <strong>recrutement 100 % gratuit*</strong> et
+            un interlocuteur unique.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -86,7 +86,7 @@ export default function RecrutementGardienPage() {
               href="/contact"
               className="rounded-xl bg-green-600 px-6 py-3 font-bold text-white hover:bg-green-700"
             >
-              Confier une recherche de gardien
+              Confier une recherche gratuite*
             </Link>
 
             <a
@@ -99,106 +99,60 @@ export default function RecrutementGardienPage() {
         </div>
       </section>
 
-      {/* INTRODUCTION */}
+      {/* AVANTAGES PÔLE GARDIENS */}
       <section className="mx-auto max-w-5xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-bold">
-          Sécuriser l’embauche d’un gardien durable pour votre copropriété
+          Pourquoi confier votre recrutement au Pôle Gardiens CoproSolutions ?
         </h2>
 
         <div className="space-y-5 text-lg leading-8 text-gray-600">
           <p>
-            Le recrutement d’un gardien d’immeuble est une décision structurante
-            pour une copropriété. Au-delà de la qualité du ménage et de la
-            ponctualité sur les sorties de poubelles, le gardien incarne le
-            lien quotidien avec les copropriétaires, les locataires et les
-            entreprises intervenantes.
+            Trouver un gardien d’immeuble fiable, ponctuel et doté d’un excellent
+            sens du service demande du temps et une connaissance fine des métiers
+            de la copropriété.
           </p>
 
           <p>
-            Grâce à notre <strong>expertise terrain de la gestion d’immeubles
-            en Île-de-France</strong>, nous faisons gagner un temps précieux aux
-            gestionnaires en présélectionnant uniquement des profils opérationnels,
-            dont les références et la rigueur ont été contrôlées en amont.
-          </p>
-        </div>
-      </section>
-
-      {/* MÉTHODE DE SÉLECTION */}
-      <section className="bg-slate-50 px-6 py-16">
-        <div className="mx-auto max-w-6xl">
-          <h2 className="mb-4 text-center text-3xl font-bold">
-            Notre processus de sélection en 4 étapes
-          </h2>
-
-          <p className="mx-auto mb-12 max-w-3xl text-center leading-7 text-gray-600">
-            Une démarche structurée pour présenter au syndic et au conseil
-            syndical une short-list de candidats pertinents.
-          </p>
-
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            <article className="rounded-2xl bg-white p-6 shadow-sm">
-              <div className="mb-2 text-2xl font-black text-green-600">01</div>
-              <h3 className="mb-3 text-lg font-bold text-blue-900">
-                Audit du poste & de la loge
-              </h3>
-              <p className="text-sm leading-6 text-gray-600">
-                Analyse du nombre de lots, des tâches exactes (catégorie A ou B),
-                des contraintes horaires et de l’état de la loge éventuelle.
-              </p>
-            </article>
-
-            <article className="rounded-2xl bg-white p-6 shadow-sm">
-              <div className="mb-2 text-2xl font-black text-green-600">02</div>
-              <h3 className="mb-3 text-lg font-bold text-blue-900">
-                Entretiens & tests métier
-              </h3>
-              <p className="text-sm leading-6 text-gray-600">
-                Vérification des compétences techniques (entretien des matériaux,
-                gestion des bacs, tenue des registres, accueil des prestataires).
-              </p>
-            </article>
-
-            <article className="rounded-2xl bg-white p-6 shadow-sm">
-              <div className="mb-2 text-2xl font-black text-green-600">03</div>
-              <h3 className="mb-3 text-lg font-bold text-blue-900">
-                Contrôle des références
-              </h3>
-              <p className="text-sm leading-6 text-gray-600">
-                Prise de contact systématique avec les précédents syndics ou
-                employeurs pour valider la fiabilité et le savoir-être du candidat.
-              </p>
-            </article>
-
-            <article className="rounded-2xl bg-white p-6 shadow-sm">
-              <div className="mb-2 text-2xl font-black text-green-600">04</div>
-              <h3 className="mb-3 text-lg font-bold text-blue-900">
-                Présentation & prise de poste
-              </h3>
-              <p className="text-sm leading-6 text-gray-600">
-                Organisation des entretiens finaux avec le gestionnaire et le
-                conseil syndical, et accompagnement lors de la passation.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      {/* RECRUTEMENT VS REMPLACEMENT */}
-      <section className="mx-auto max-w-5xl px-6 py-16">
-        <h2 className="mb-6 text-3xl font-bold">
-          Transition sécurisée : assurez la continuité pendant le recrutement
-        </h2>
-
-        <div className="space-y-5 text-lg leading-8 text-gray-600">
-          <p>
-            Recruter le bon gardien prend généralement plusieurs semaines. Pour
-            éviter que l’immeuble ne reste sans entretien ni gestion des poubelles
-            durant cette période, CoproSolutions met en place un{" "}
+            Avec le <strong>Pôle Gardiens de CoproSolutions</strong>, vous bénéficiez
+            d’un <strong>interlocuteur unique</strong> qui gère à la fois la continuité
+            immédiate sur votre immeuble (via notre service de{" "}
             <Link href="/remplacement-gardien" className="font-bold text-blue-700 underline">
-              remplacement de gardien temporaire sous 24 à 48h
-            </Link>{" "}
-            jusqu’à l’arrivée officielle de votre nouveau salarié.
+              remplacement de gardien sous 24 à 48h
+            </Link>
+            ) et la recherche de votre futur salarié <strong>100 % gratuitement*</strong>.
           </p>
+        </div>
+
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <article className="rounded-2xl border border-green-200 bg-green-50/50 p-6">
+            <h3 className="mb-3 text-xl font-bold text-green-800">
+              100 % Gratuit* pour la copropriété
+            </h3>
+            <p className="leading-7 text-gray-600">
+              Aucun honoraire de cabinet de recrutement à supporter par le budget
+              de la copropriété*.
+            </p>
+          </article>
+
+          <article className="rounded-2xl border p-6">
+            <h3 className="mb-3 text-xl font-bold text-blue-900">
+              Un interlocuteur unique
+            </h3>
+            <p className="leading-7 text-gray-600">
+              Un seul contact dédié pour piloter le remplacement temporaire et le
+              recrutement définitif sans rupture de service.
+            </p>
+          </article>
+
+          <article className="rounded-2xl border p-6">
+            <h3 className="mb-3 text-xl font-bold text-blue-900">
+              Catégories A & B • Toutes résidences
+            </h3>
+            <p className="leading-7 text-gray-600">
+              Profils sélectionnés pour les petites et moyennes copropriétés,
+              résidences avec loge ou Immeubles de Grande Hauteur (IGH).
+            </p>
+          </article>
         </div>
       </section>
 
@@ -206,7 +160,7 @@ export default function RecrutementGardienPage() {
       <section className="bg-slate-50 px-6 py-16">
         <div className="mx-auto max-w-5xl">
           <h2 className="mb-8 text-3xl font-bold">
-            Questions fréquentes — Recrutement de gardien
+            Questions fréquentes — Recrutement de gardien gratuit*
           </h2>
 
           <div className="space-y-4">
@@ -248,18 +202,24 @@ export default function RecrutementGardienPage() {
             Val-de-Marne (94) →
           </Link>
         </div>
+
+        <p className="mt-8 text-xs text-gray-500">
+          * Recrutement de gardien d’immeuble offert dans le cadre d’un partenariat
+          avec CoproSolutions (conditions détaillées sur simple demande auprès de
+          votre interlocuteur dédié).
+        </p>
       </section>
 
       {/* CTA */}
       <section className="bg-blue-950 px-6 py-20 text-center text-white">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-5 text-3xl font-bold">
-            Vous recherchez un gardien pour votre copropriété ?
+            Besoin de recruter ou remplacer un gardien d’immeuble ?
           </h2>
 
           <p className="mb-8 text-lg leading-8 text-blue-100">
-            Présentez-nous votre résidence, les missions prévues et vos
-            critères : nous vous recontactons sous 24h.
+            Échangez directement avec votre interlocuteur dédié Pôle Gardiens :
+            réponse sous 24h.
           </p>
 
           <div className="flex flex-col justify-center gap-3 sm:flex-row">
@@ -267,7 +227,7 @@ export default function RecrutementGardienPage() {
               href="/contact"
               className="rounded-xl bg-green-600 px-6 py-3 font-bold text-white hover:bg-green-700"
             >
-              Présenter votre besoin
+              Contacter le Pôle Gardiens
             </Link>
 
             <a
