@@ -102,7 +102,7 @@ export default function Home() {
             <p className="leading-8 text-gray-600">
               Entretenir une copropriété ne s&apos;improvise pas comme un local commercial
               ou industriel. Implantée au <strong>73 rue du Château à Boulogne-Billancourt</strong>,{" "}
-              <strong>CoproSolutions</strong> déploie uniquement des intervenants
+              <strong>CoproSolutions</strong>{" "}déploie uniquement des intervenants
               qualifiés ou formés en interne à nos standards d&apos;exigence,{" "}
               <strong>du simple agent d&apos;entretien jusqu&apos;au régisseur</strong>,
               pilotés par un <strong>interlocuteur unique</strong> et sans sous-traitance.
@@ -576,3 +576,4 @@ export default function Home() {
     </div>
   );
 }
+
