@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 
 const siteUrl = "https://www.coprosolutions.net";
@@ -8,30 +9,26 @@ export const metadata: Metadata = {
 
   title: {
     default:
-      "CoproSolutions | Entretien d'immeuble et de copropriété",
+      "CoproSolutions | Spécialiste multiservices de la copropriété (92, 75, 78)",
     template: "%s | CoproSolutions",
   },
 
   description:
-    "CoproSolutions assure l'entretien d'immeubles et de copropriétés, le nettoyage des parties communes, l'entretien de bureaux et le remplacement de gardiens à Paris et en Île-de-France.",
+    "Spécialiste multiservices de la copropriété à Paris (75), Hauts-de-Seine (92) et Yvelines (78) : Pôle Gardiens & Régisseurs (recrutement 100 % gratuit*), Pôle Entretien (petites, moyennes copropriétés & IGH) et Pôle Exceptionnel.",
 
   keywords: [
-    "entretien immeuble",
-    "entretien d'immeuble",
-    "entretien parties communes",
-    "entretien immeuble de bureaux",
     "entretien copropriété",
     "nettoyage copropriété",
-    "nettoyage immeuble",
     "remplacement gardien immeuble",
-    "entretien bureaux",
-    "nettoyage bureaux",
-    "sortie poubelles copropriété",
-    "travaux exceptionnels copropriété",
+    "recrutement gardien gratuit",
+    "régisseur immeuble",
+    "entretien copropriété IGH",
     "nettoyage copropriété Paris",
     "nettoyage copropriété Hauts-de-Seine",
     "nettoyage copropriété Yvelines",
     "entretien copropriété Boulogne-Billancourt",
+    "débarras encombrants copropriété",
+    "nettoyage parking copropriété",
     "CoproSolutions",
   ],
 
@@ -53,17 +50,17 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: "CoproSolutions",
     title:
-      "CoproSolutions | Entretien d'immeuble et de copropriété",
+      "CoproSolutions | Spécialiste multiservices de la copropriété (92, 75, 78)",
     description:
-      "Entretien et nettoyage d'immeubles et de copropriétés, bureaux et parties communes. Remplacement de gardiens à Paris et en Île-de-France.",
+      "De l'agent d'entretien au régisseur : Pôle Gardiens (recrutement 100 % gratuit*), Pôle Entretien (petites, moyennes résidences & IGH) et Pôle Exceptionnel.",
   },
 
   twitter: {
     card: "summary_large_image",
     title:
-      "CoproSolutions | Entretien d'immeuble et de copropriété",
+      "CoproSolutions | Spécialiste multiservices de la copropriété",
     description:
-      "Entretien d'immeubles, nettoyage de copropriétés, bureaux et remplacement de gardiens à Paris et en Île-de-France.",
+      "3 pôles dédiés aux syndics et copropriétés : Gardiens & Régisseurs, Entretien régulier (IGH) et Travaux exceptionnels à Paris et Île-de-France.",
   },
 
   category: "business",
@@ -75,7 +72,7 @@ const localBusinessSchema = {
   "@id": `${siteUrl}/#organization`,
   name: "CoproSolutions",
   url: siteUrl,
-    telephone: "+33658876579",
+  telephone: "+33658876579",
   email: "coprosolutions@coprosolutions.net",
   address: {
     "@type": "PostalAddress",
@@ -85,7 +82,7 @@ const localBusinessSchema = {
     addressCountry: "FR",
   },
   description:
-    "Entreprise spécialisée dans l'entretien de copropriétés, le nettoyage d'immeubles, l'entretien de bureaux et le remplacement de gardiens en Île-de-France.",
+    "Spécialiste multiservices de la copropriété en Île-de-France : Pôle Gardiens & Régisseurs (remplacement 24-48h et recrutement 100% gratuit*), Pôle Entretien régulier (petites, moyennes copropriétés et IGH) et Pôle Travaux exceptionnels.",
   areaServed: [
     {
       "@type": "AdministrativeArea",
@@ -113,12 +110,12 @@ const localBusinessSchema = {
     },
   ],
   serviceType: [
-    "Entretien de copropriétés",
-    "Nettoyage d'immeubles",
-    "Entretien de bureaux",
-    "Remplacement de gardiens d'immeuble",
-    "Sortie et rentrée des poubelles",
-    "Travaux exceptionnels",
+    "Remplacement de gardiens d'immeuble et régisseurs",
+    "Recrutement de gardiens d'immeuble 100% gratuit",
+    "Entretien régulier de copropriétés (petites, moyennes résidences et IGH)",
+    "Débarras d'encombrants, nettoyage de parkings et shampouinage de moquettes",
+    "Sortie et rentrée des poubelles en copropriété",
+    "Entretien de cabinets de syndics et bureaux",
   ],
 };
 
@@ -142,23 +139,35 @@ export default function RootLayout({
         {/* HEADER */}
         <header
           style={{
-            padding: 15,
+            padding: "15px 24px",
             background: "#0f172a",
             color: "white",
             display: "flex",
+            flexWrap: "wrap",
             justifyContent: "space-between",
             alignItems: "center",
+            gap: 12,
           }}
         >
           <div>
-            <strong>COPROSOLUTIONS</strong>
+            <Link
+              href="/"
+              style={{
+                color: "white",
+                fontWeight: "bold",
+                textDecoration: "none",
+                letterSpacing: "0.05em",
+              }}
+            >
+              COPROSOLUTIONS
+            </Link>
           </div>
 
-          <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 20 }}>
             <a
               href="tel:+33658876579"
               style={{
-                color: "white",
+                color: "#4ade80",
                 fontWeight: "bold",
                 textDecoration: "none",
               }}
@@ -166,22 +175,33 @@ export default function RootLayout({
               📞 06 58 87 65 79
             </a>
 
-            <nav style={{ display: "flex", gap: 15 }}>
-              <a href="/" style={{ color: "white" }}>
+            <nav style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
+              <Link href="/" style={{ color: "white", textDecoration: "none" }}>
                 Accueil
-              </a>
+              </Link>
 
-              <a href="/services" style={{ color: "white" }}>
-                Services
-              </a>
+              <Link href="/services" style={{ color: "white", textDecoration: "none" }}>
+                Nos 3 pôles
+              </Link>
 
-              <a href="/zones" style={{ color: "white" }}>
+              <Link href="/zones" style={{ color: "white", textDecoration: "none" }}>
                 Zones
-              </a>
+              </Link>
 
-              <a href="/contact" style={{ color: "white" }}>
-                Devis
-              </a>
+              <Link href="/guides" style={{ color: "white", textDecoration: "none" }}>
+                Guides syndics
+              </Link>
+
+              <Link
+                href="/contact"
+                style={{
+                  color: "white",
+                  fontWeight: "bold",
+                  textDecoration: "none",
+                }}
+              >
+                Devis 24h
+              </Link>
             </nav>
           </div>
         </header>
@@ -189,27 +209,38 @@ export default function RootLayout({
         {/* CONTENU */}
         <main style={{ minHeight: "80vh" }}>{children}</main>
 
-        {/* CTA FIXE */}
-        <a
-          href="tel:+33658876579"
-          className="fixed bottom-4 right-4 bg-green-600 text-white px-4 py-3 rounded-full shadow-lg z-50"
-        >
-          📞 Appeler maintenant
-        </a>
-
         {/* FOOTER */}
         <footer
           style={{
-            padding: 20,
+            padding: "28px 20px",
             background: "#111827",
             color: "white",
             textAlign: "center",
+            fontSize: "14px",
           }}
         >
-          © COPROSOLUTIONS - Entretien copropriété Île-de-France
+          <div style={{ marginBottom: 12, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 18 }}>
+            <Link href="/remplacement-gardien" style={{ color: "#cbd5e1", textDecoration: "none" }}>
+              Remplacement gardien & régisseur
+            </Link>
+            <Link href="/recrutement-gardien" style={{ color: "#cbd5e1", textDecoration: "none" }}>
+              Recrutement gardien 100 % gratuit*
+            </Link>
+            <Link href="/nettoyage-copropriete-paris" style={{ color: "#cbd5e1", textDecoration: "none" }}>
+              Entretien copropriété & IGH
+            </Link>
+            <Link href="/travaux-exceptionnels" style={{ color: "#cbd5e1", textDecoration: "none" }}>
+              Travaux exceptionnels
+            </Link>
+            <Link href="/guides" style={{ color: "#cbd5e1", textDecoration: "none" }}>
+              Guides pratiques
+            </Link>
+          </div>
+          <div>
+            © COPROSOLUTIONS — 73 rue du Château, 92100 Boulogne-Billancourt • Spécialiste multiservices de la copropriété en Île-de-France
+          </div>
         </footer>
       </body>
     </html>
   );
 }
-
