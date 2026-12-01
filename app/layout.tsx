@@ -53,6 +53,14 @@ export const metadata: Metadata = {
       "CoproSolutions | Spécialiste multiservices de la copropriété (92, 75, 78)",
     description:
       "De l'agent d'entretien au régisseur : Pôle Gardiens (recrutement 100 % gratuit*), Pôle Entretien (petites, moyennes résidences & IGH) et Pôle Exceptionnel.",
+    images: [
+      {
+        url: "/images/logo.png",
+        width: 1024,
+        height: 1536,
+        alt: "Logo CoproSolutions - Entretien copropriétés & bureaux",
+      },
+    ],
   },
 
   twitter: {
@@ -61,6 +69,7 @@ export const metadata: Metadata = {
       "CoproSolutions | Spécialiste multiservices de la copropriété",
     description:
       "3 pôles dédiés aux syndics et copropriétés : Gardiens & Régisseurs, Entretien régulier (IGH) et Travaux exceptionnels à Paris et Île-de-France.",
+    images: ["/images/logo.png"],
   },
 
   category: "business",
@@ -72,6 +81,8 @@ const localBusinessSchema = {
   "@id": `${siteUrl}/#organization`,
   name: "CoproSolutions",
   url: siteUrl,
+  logo: `${siteUrl}/images/logo.png`,
+  image: `${siteUrl}/images/logo.png`,
   telephone: "+33658876579",
   email: "coprosolutions@coprosolutions.net",
   address: {
@@ -136,46 +147,36 @@ export default function RootLayout({
       </head>
 
       <body style={{ margin: 0, fontFamily: "Arial, sans-serif" }}>
-        {/* HEADER */}
-        <header
-          style={{
-            padding: "15px 24px",
-            background: "#0f172a",
-            color: "white",
-            display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "space-between",
-            alignItems: "center",
-            gap: 12,
-          }}
-        >
-          <div>
-            <Link
-              href="/"
-              style={{
-                color: "white",
-                fontWeight: "bold",
-                textDecoration: "none",
-                letterSpacing: "0.05em",
-              }}
-            >
-              COPROSOLUTIONS
-            </Link>
-          </div>
+        {/* HEADER RESPONSIVE */}
+        <header className="site-header">
+          <Link
+            href="/"
+            aria-label="Accueil CoproSolutions"
+            className="logo-badge"
+          >
+            <img
+              src="/images/logo.png"
+              alt="CoproSolutions - Entretien copropriétés & bureaux"
+              width={1024}
+              height={1536}
+              className="logo-img-header"
+            />
+          </Link>
 
-          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 20 }}>
-            <a
-              href="tel:+33658876579"
-              style={{
-                color: "#4ade80",
-                fontWeight: "bold",
-                textDecoration: "none",
-              }}
-            >
-              📞 06 58 87 65 79
-            </a>
+          <a
+            href="tel:+33658876579"
+            style={{
+              color: "#4ade80",
+              fontWeight: "bold",
+              textDecoration: "none",
+              fontSize: "15px",
+            }}
+          >
+            📞 06 58 87 65 79
+          </a>
 
-            <nav style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
+          <div className="header-actions">
+            <nav className="header-nav">
               <Link href="/" style={{ color: "white", textDecoration: "none" }}>
                 Accueil
               </Link>
@@ -212,14 +213,26 @@ export default function RootLayout({
         {/* FOOTER */}
         <footer
           style={{
-            padding: "28px 20px",
+            padding: "32px 20px",
             background: "#111827",
             color: "white",
             textAlign: "center",
             fontSize: "14px",
           }}
         >
-          <div style={{ marginBottom: 12, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 18 }}>
+          <div style={{ marginBottom: 16 }}>
+            <Link href="/" className="logo-badge">
+              <img
+                src="/images/logo.png"
+                alt="CoproSolutions"
+                width={1024}
+                height={1536}
+                className="logo-img-footer"
+              />
+            </Link>
+          </div>
+
+          <div style={{ marginBottom: 14, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 18 }}>
             <Link href="/remplacement-gardien" style={{ color: "#cbd5e1", textDecoration: "none" }}>
               Remplacement gardien & régisseur
             </Link>
@@ -236,6 +249,7 @@ export default function RootLayout({
               Guides pratiques
             </Link>
           </div>
+
           <div>
             © COPROSOLUTIONS — 73 rue du Château, 92100 Boulogne-Billancourt • Spécialiste multiservices de la copropriété en Île-de-France
           </div>
