@@ -2,9 +2,9 @@
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Pôle Gardiens : Remplacement de gardien d'immeuble sous 24–48h (Paris, 92, 78)",
+  title: "Pôle Gardiens : Remplacement de gardien & régisseur sous 24–48h (Paris, 92, 78)",
   description:
-    "Pôle Gardiens CoproSolutions : remplacement de gardien d'immeuble sous 24 à 48h et recrutement 100% gratuit* avec un interlocuteur unique à Paris, Hauts-de-Seine (92) et Yvelines (78).",
+    "Pôle Gardiens CoproSolutions : remplacement sous 24 à 48h et recrutement 100% gratuit* (de l'agent d'entretien au régisseur d'immeuble) avec un interlocuteur unique à Paris, 92 et 78.",
   alternates: {
     canonical: "/remplacement-gardien",
   },
@@ -12,19 +12,19 @@ export const metadata: Metadata = {
 
 const faqItems = [
   {
-    question: "En combien de temps pouvez-vous remplacer un gardien d'immeuble en arrêt maladie ?",
+    question: "Quels profils pouvez-vous remplacer dans nos copropriétés ?",
     answer:
-      "Basés à Boulogne-Billancourt (92), nous mettons en place un gardien remplaçant qualifié sous 24 à 48h sur Paris (75), les Hauts-de-Seine (92), les Yvelines (78) et le Val-de-Marne (94), dès validation du devis.",
+      "Notre Pôle Gardiens déploie des intervenants qualifiés et formés aux codes de la copropriété, du simple agent d'entretien d'immeuble jusqu'au gardien logé (catégorie B) et au régisseur de résidence ou d'IGH.",
   },
   {
-    question: "Qui pilote le remplacement de gardien pour le syndic ?",
+    question: "En combien de temps pouvez-vous remplacer un gardien en arrêt maladie ?",
+    answer:
+      "Basés à Boulogne-Billancourt (92), nous mettons en place un remplaçant qualifié sous 24 à 48h sur Paris (75), les Hauts-de-Seine (92), les Yvelines (78) et le Val-de-Marne (94), dès validation du devis.",
+  },
+  {
+    question: "Qui pilote le remplacement pour le syndic ?",
     answer:
       "Vous bénéficiez d'un interlocuteur unique dédié au sein de notre Pôle Gardiens pour coordonner la prise de poste, le suivi des consignes de la résidence et la restitution des accès en fin de mission.",
-  },
-  {
-    question: "Intervenez-vous sur tous types d'immeubles (petites résidences et IGH) ?",
-    answer:
-      "Oui, nous adaptons le profil du remplaçant aux spécificités de votre copropriété : employé d'immeuble (catégorie A) ou gardien logé (catégorie B), petite résidence parisienne ou Immeuble de Grande Hauteur (IGH).",
   },
   {
     question: "Fournissez-vous les documents administratifs pour le syndic ?",
@@ -38,9 +38,9 @@ const serviceSchema = {
   "@graph": [
     {
       "@type": "Service",
-      name: "Pôle Gardiens — Remplacement de gardien d'immeuble et de copropriété",
+      name: "Pôle Gardiens — Remplacement de gardien d'immeuble et régisseur",
       description:
-        "Remplacement de gardien d'immeuble de courte, moyenne ou longue durée avec interlocuteur unique pour syndics et copropriétés à Paris et en Île-de-France.",
+        "Remplacement de gardien d'immeuble, employé d'immeuble et régisseur de courte, moyenne ou longue durée avec interlocuteur unique à Paris et en Île-de-France.",
       provider: {
         "@id": "https://www.coprosolutions.net/#organization",
       },
@@ -72,17 +72,18 @@ export default function RemplacementGardien() {
       <section className="bg-slate-900 px-6 py-20 text-white">
         <div className="mx-auto max-w-5xl text-center">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-green-400">
-            PÔLE 1 • GARDIENS D’IMMEUBLE • INTERLOCUTEUR UNIQUE
+            PÔLE 1 • GARDIENS & RÉGISSEURS • INTERLOCUTEUR UNIQUE
           </p>
 
           <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl">
-            Remplacement de gardien d’immeuble à Paris et en Île-de-France
+            Remplacement de gardien d’immeuble & régisseur (Paris, 92, 78)
           </h1>
 
           <p className="mx-auto max-w-3xl text-lg leading-8 text-slate-200">
             Arrêt maladie imprévu, congés d’été, fêtes de fin d’année ou période
-            de transition : notre Pôle Gardiens assure la continuité intégrale du
-            service en copropriété sous 24 à 48h, avec zéro sous-traitance.
+            de transition : notre Pôle Gardiens mobilise sous 24 à 48h des
+            intervenants qualifiés et formés aux exigences de la copropriété,
+            de l’agent d’entretien au régisseur.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -106,32 +107,26 @@ export default function RemplacementGardien() {
       {/* INTRODUCTION MÉTIER */}
       <section className="mx-auto max-w-5xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-bold">
-          Une continuité de service immédiate pilotée par un interlocuteur unique
+          Une expertise dédiée exclusivement à la copropriété, de l’employé d’immeuble au régisseur
         </h2>
 
         <div className="space-y-5 text-lg leading-8 text-gray-600">
           <p>
-            L’absence soudaine d’un gardien ou d’un employé d’immeuble génère
-            immédiatement des tensions dans une copropriété : bacs à ordures non
-            sortis les jours de collecte, courrier et colis en attente, halls non
-            entretenus et sollicitations répétées auprès du gestionnaire.
+            À la différence des agences d’intérim ou sociétés de nettoyage généralistes,{" "}
+            <strong>CoproSolutions</strong> est spécialisée uniquement dans les
+            métiers de la copropriété. Nos équipes sont composées d’intervenants
+            expérimentés ou formés en interne aux codes de l’immeuble, du simple
+            agent d’entretien jusqu’au gardien logé et au régisseur de résidence ou d’IGH.
           </p>
 
           <p>
-            Forts de <strong>5 années d’expérience à la direction d’une agence spécialisée
-            dans le remplacement de gardiens en Île-de-France</strong>, nous avons structuré
-            notre <strong>Pôle Gardiens</strong> au départ de Boulogne-Billancourt (92)
-            pour déployer des remplaçants fiables et expérimentés sur les petites,
-            moyennes copropriétés et Immeubles de Grande Hauteur (IGH).
-          </p>
-
-          <p>
-            Et si votre gardien part à la retraite ou démissionne, notre Pôle Gardiens
-            prend également en charge le{" "}
+            Piloté par un <strong>interlocuteur unique</strong> depuis Boulogne-Billancourt (92),
+            notre Pôle Gardiens assure la continuité de service sans sous-traitance
+            et prend également en charge le{" "}
             <Link href="/recrutement-gardien" className="font-bold text-green-700 underline">
               recrutement de votre nouveau gardien 100 % gratuitement*
             </Link>{" "}
-            tout en assurant l’intérim sur place.
+            en cas de départ définitif.
           </p>
         </div>
       </section>
@@ -169,10 +164,10 @@ export default function RemplacementGardien() {
 
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <div className="mb-3 text-3xl font-black text-green-400">03</div>
-              <h3 className="mb-2 text-xl font-bold">Zéro sous-traitance</h3>
+              <h3 className="mb-2 text-xl font-bold">Profils qualifiés & formés</h3>
               <p className="text-sm leading-7 text-blue-100">
-                Des agents salariés habitués aux exigences des copropriétés
-                parisiennes, des Hauts-de-Seine et des Yvelines.
+                Des agents salariés formés en interne, du simple agent d’entretien
+                au régisseur, sans aucune sous-traitance.
               </p>
             </div>
           </div>
@@ -227,21 +222,21 @@ export default function RemplacementGardien() {
 
             <article className="rounded-2xl bg-white p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-blue-700">
-                Congé maternité ou longue maladie
+                Remplacement de régisseur & IGH
               </h3>
               <p className="leading-7 text-gray-600">
-                Mise en place d’un remplaçant stable sur plusieurs semaines ou mois
-                afin de préserver les repères des copropriétaires.
+                Mise à disposition de profils expérimentés dans le suivi technique,
+                la coordination des prestataires et la gestion de grandes résidences.
               </p>
             </article>
 
             <article className="rounded-2xl bg-white p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-blue-700">
-                Formation obligatoire du gardien
+                Congé maternité ou longue maladie
               </h3>
               <p className="leading-7 text-gray-600">
-                Couverture ponctuelle de quelques jours pendant les stages de
-                formation professionnelle de votre salarié d’immeuble.
+                Mise en place d’un remplaçant stable sur plusieurs semaines ou mois
+                afin de préserver les repères des copropriétaires.
               </p>
             </article>
 
@@ -261,7 +256,7 @@ export default function RemplacementGardien() {
       {/* MISSIONS */}
       <section className="mx-auto max-w-5xl px-6 py-16">
         <h2 className="mb-6 text-3xl font-bold">
-          Missions assurées par nos gardiens remplaçants
+          Missions assurées par nos gardiens et régisseurs remplaçants
         </h2>
 
         <p className="mb-8 text-lg leading-8 text-gray-600">
@@ -302,11 +297,11 @@ export default function RemplacementGardien() {
 
           <div className="rounded-xl border p-6">
             <h3 className="mb-3 text-xl font-bold">
-              Vigilance technique & accueil prestataires
+              Vigilance technique & suivi prestataires
             </h3>
             <p className="leading-7 text-gray-600">
-              Ouverture aux entreprises de maintenance (ascensoriste, chauffagiste,
-              plombier) et signalement immédiat de toute anomalie au syndic.
+              Accueil et suivi des entreprises de maintenance (ascensoriste, chauffagiste,
+              plombier) et remontée immédiate des anomalies au syndic.
             </p>
           </div>
         </div>
@@ -395,7 +390,7 @@ export default function RemplacementGardien() {
       <section className="bg-blue-950 px-6 py-20 text-center text-white">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-5 text-3xl font-bold">
-            Besoin d’un remplacement de gardien sous 24 à 48h ?
+            Besoin d’un remplacement de gardien ou régisseur sous 24 à 48h ?
           </h2>
 
           <p className="mb-8 text-lg leading-8 text-blue-100">
